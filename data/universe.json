@@ -453,7 +453,8 @@
   "market": "US",
   "sector": "Industrials",
   "tags": [
-   "SP500"
+   "SP500",
+   "US_TOP"
   ]
  },
  "BKR": {
@@ -2046,8 +2047,7 @@
   "market": "US",
   "sector": "Industrials",
   "tags": [
-   "SP500",
-   "US_TOP"
+   "SP500"
   ]
  },
  "ILMN": {
@@ -3646,7 +3646,8 @@
   "market": "US",
   "sector": "Consumer Staples",
   "tags": [
-   "SP500"
+   "SP500",
+   "US_TOP"
   ]
  },
  "TEL": {
@@ -4292,18 +4293,18 @@
    "US_TOP"
   ]
  },
- "SNY": {
-  "name": "Sanofi ADS",
-  "market": "US",
-  "sector": "Health Care",
-  "tags": [
-   "US_TOP"
-  ]
- },
  "METAM": {
   "name": "Meta Platforms Inc. Depositary Shares representing a 1/20th Interest in a Share of Series A Mandatory Convertible Preferred Stock",
   "market": "US",
   "sector": "Technology",
+  "tags": [
+   "US_TOP"
+  ]
+ },
+ "SNY": {
+  "name": "Sanofi ADS",
+  "market": "US",
+  "sector": "Health Care",
   "tags": [
    "US_TOP"
   ]
@@ -4356,16 +4357,16 @@
    "US_TOP"
   ]
  },
- "ONC": {
-  "name": "BeOne Medicines Ltd. American Depositary Shares",
+ "MDLN": {
+  "name": "Medline Inc. Class A Common Stock",
   "market": "US",
   "sector": "Health Care",
   "tags": [
    "US_TOP"
   ]
  },
- "MDLN": {
-  "name": "Medline Inc. Class A Common Stock",
+ "ONC": {
+  "name": "BeOne Medicines Ltd. American Depositary Shares",
   "market": "US",
   "sector": "Health Care",
   "tags": [
@@ -4376,14 +4377,6 @@
   "name": "Huntington Bancshares Incorporated Depositary Shares Each Representing a 1/40th Interest in a Share of 6.875% Series J Non-Cumulative Perpetual Preferred Stock",
   "market": "US",
   "sector": "Finance",
-  "tags": [
-   "US_TOP"
-  ]
- },
- "ZS": {
-  "name": "Zscaler Inc. Common Stock",
-  "market": "US",
-  "sector": "Technology",
   "tags": [
    "US_TOP"
   ]
@@ -4400,6 +4393,14 @@
   "name": "BrightSpring Health Services Inc. Tangible Equity Unit",
   "market": "US",
   "sector": "Health Care",
+  "tags": [
+   "US_TOP"
+  ]
+ },
+ "ZS": {
+  "name": "Zscaler Inc. Common Stock",
+  "market": "US",
+  "sector": "Technology",
   "tags": [
    "US_TOP"
   ]
@@ -4436,16 +4437,16 @@
    "US_TOP"
   ]
  },
- "SITM": {
-  "name": "SiTime Corporation Common Stock",
+ "STRF": {
+  "name": "Strategy Inc 10.00% Series A Perpetual Strife Preferred Stock",
   "market": "US",
   "sector": "Technology",
   "tags": [
    "US_TOP"
   ]
  },
- "STRF": {
-  "name": "Strategy Inc 10.00% Series A Perpetual Strife Preferred Stock",
+ "STRC": {
+  "name": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
   "market": "US",
   "sector": "Technology",
   "tags": [
@@ -4468,42 +4469,10 @@
    "US_TOP"
   ]
  },
- "STRC": {
-  "name": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
-  "market": "US",
-  "sector": "Technology",
-  "tags": [
-   "US_TOP"
-  ]
- },
  "HBANZ": {
   "name": "Huntington Bancshares Incorporated Depositary Shares Each Representing a 1/1000th Interest in a Share of 5.50% Series L Non-Cumulative Perpetual Preferred Stock",
   "market": "US",
   "sector": "Finance",
-  "tags": [
-   "US_TOP"
-  ]
- },
- "GMAB": {
-  "name": "Genmab A/S ADS",
-  "market": "US",
-  "sector": "Health Care",
-  "tags": [
-   "US_TOP"
-  ]
- },
- "RKLB": {
-  "name": "Rocket Lab Corporation Common Stock",
-  "market": "US",
-  "sector": "Industrials",
-  "tags": [
-   "US_TOP"
-  ]
- },
- "ALAB": {
-  "name": "Astera Labs Inc. Common Stock",
-  "market": "US",
-  "sector": "Technology",
   "tags": [
    "US_TOP"
   ]
@@ -4516,26 +4485,10 @@
    "US_TOP"
   ]
  },
- "TEAM": {
-  "name": "Atlassian Corporation Class A Common Stock",
-  "market": "US",
-  "sector": "Technology",
-  "tags": [
-   "US_TOP"
-  ]
- },
- "ROIV": {
-  "name": "Roivant Sciences Ltd. Common Shares",
+ "GMAB": {
+  "name": "Genmab A/S ADS",
   "market": "US",
   "sector": "Health Care",
-  "tags": [
-   "US_TOP"
-  ]
- },
- "ESLT": {
-  "name": "Elbit Systems Ltd. Ordinary Shares",
-  "market": "US",
-  "sector": "Industrials",
   "tags": [
    "US_TOP"
   ]
@@ -4548,10 +4501,42 @@
    "US_TOP"
   ]
  },
- "AGNCN": {
-  "name": "AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 7.00% Series C Fixed-To-Floating Rate Cumulative Redeemable Preferred Stock",
+ "RKLB": {
+  "name": "Rocket Lab Corporation Common Stock",
   "market": "US",
-  "sector": "Real Estate",
+  "sector": "Industrials",
+  "tags": [
+   "US_TOP"
+  ]
+ },
+ "TEAM": {
+  "name": "Atlassian Corporation Class A Common Stock",
+  "market": "US",
+  "sector": "Technology",
+  "tags": [
+   "US_TOP"
+  ]
+ },
+ "ESLT": {
+  "name": "Elbit Systems Ltd. Ordinary Shares",
+  "market": "US",
+  "sector": "Industrials",
+  "tags": [
+   "US_TOP"
+  ]
+ },
+ "ROIV": {
+  "name": "Roivant Sciences Ltd. Common Shares",
+  "market": "US",
+  "sector": "Health Care",
+  "tags": [
+   "US_TOP"
+  ]
+ },
+ "ALAB": {
+  "name": "Astera Labs Inc. Common Stock",
+  "market": "US",
+  "sector": "Technology",
   "tags": [
    "US_TOP"
   ]
@@ -4560,6 +4545,14 @@
   "name": "Vodafone Group Plc American Depositary Shares",
   "market": "US",
   "sector": "Telecommunications",
+  "tags": [
+   "US_TOP"
+  ]
+ },
+ "AGNCN": {
+  "name": "AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 7.00% Series C Fixed-To-Floating Rate Cumulative Redeemable Preferred Stock",
+  "market": "US",
+  "sector": "Real Estate",
   "tags": [
    "US_TOP"
   ]
@@ -4588,10 +4581,10 @@
    "US_TOP"
   ]
  },
- "TW": {
-  "name": "Tradeweb Markets Inc. Class A Common Stock",
+ "AGNCM": {
+  "name": "AGNC Investment Corp. Depositary Shares rep 6.875% Series D Fixed-to-Floating Cumulative Redeemable Preferred Stock",
   "market": "US",
-  "sector": "Finance",
+  "sector": "Real Estate",
   "tags": [
    "US_TOP"
   ]
@@ -4620,18 +4613,18 @@
    "US_TOP"
   ]
  },
- "HSBC": {
-  "name": "HSBC Holdings plc. Common Stock",
-  "market": "US",
-  "sector": "Finance",
-  "tags": [
-   "US_TOP"
-  ]
- },
  "TM": {
   "name": "Toyota Motor Corporation Common Stock",
   "market": "US",
   "sector": "Industrials",
+  "tags": [
+   "US_TOP"
+  ]
+ },
+ "HSBC": {
+  "name": "HSBC Holdings plc. Common Stock",
+  "market": "US",
+  "sector": "Finance",
   "tags": [
    "US_TOP"
   ]
@@ -4732,14 +4725,6 @@
    "US_TOP"
   ]
  },
- "SONY": {
-  "name": "Sony Group Corporation American Depositary Shares ",
-  "market": "US",
-  "sector": "Consumer Staples",
-  "tags": [
-   "US_TOP"
-  ]
- },
  "BUD": {
   "name": "Anheuser-Busch Inbev SA Sponsored ADR (Belgium)",
   "market": "US",
@@ -4748,16 +4733,24 @@
    "US_TOP"
   ]
  },
- "SMFG": {
-  "name": "Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan)",
+ "SONY": {
+  "name": "Sony Group Corporation American Depositary Shares ",
   "market": "US",
-  "sector": "Finance",
+  "sector": "Consumer Staples",
   "tags": [
    "US_TOP"
   ]
  },
  "HDB": {
   "name": "HDFC Bank Limited Common Stock",
+  "market": "US",
+  "sector": "Finance",
+  "tags": [
+   "US_TOP"
+  ]
+ },
+ "SMFG": {
+  "name": "Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan)",
   "market": "US",
   "sector": "Finance",
   "tags": [
@@ -4772,24 +4765,8 @@
    "US_TOP"
   ]
  },
- "NET": {
-  "name": "Cloudflare Inc. Class A Common Stock",
-  "market": "US",
-  "sector": "Technology",
-  "tags": [
-   "US_TOP"
-  ]
- },
  "UBS": {
   "name": "UBS Group AG Registered Ordinary Shares",
-  "market": "US",
-  "sector": "Finance",
-  "tags": [
-   "US_TOP"
-  ]
- },
- "IBN": {
-  "name": "ICICI Bank Limited Common Stock",
   "market": "US",
   "sector": "Finance",
   "tags": [
@@ -4812,6 +4789,14 @@
    "US_TOP"
   ]
  },
+ "IBN": {
+  "name": "ICICI Bank Limited Common Stock",
+  "market": "US",
+  "sector": "Finance",
+  "tags": [
+   "US_TOP"
+  ]
+ },
  "BTI": {
   "name": "British American Tobacco  Industries p.l.c. Common Stock ADR",
   "market": "US",
@@ -4820,10 +4805,10 @@
    "US_TOP"
   ]
  },
- "SCCO": {
-  "name": "Southern Copper Corporation Common Stock",
+ "NET": {
+  "name": "Cloudflare Inc. Class A Common Stock",
   "market": "US",
-  "sector": "Basic Materials",
+  "sector": "Technology",
   "tags": [
    "US_TOP"
   ]
@@ -4832,6 +4817,14 @@
   "name": "AT&T Inc. 5.350% Global Notes due 2066",
   "market": "US",
   "sector": "Telecommunications",
+  "tags": [
+   "US_TOP"
+  ]
+ },
+ "SCCO": {
+  "name": "Southern Copper Corporation Common Stock",
+  "market": "US",
+  "sector": "Basic Materials",
   "tags": [
    "US_TOP"
   ]
@@ -4924,14 +4917,6 @@
    "US_TOP"
   ]
  },
- "CNQ": {
-  "name": "Canadian Natural Resources Limited Common Stock",
-  "market": "US",
-  "sector": "Energy",
-  "tags": [
-   "US_TOP"
-  ]
- },
  "RACE": {
   "name": "Ferrari N.V. Common Shares",
   "market": "US",
@@ -4940,18 +4925,18 @@
    "US_TOP"
   ]
  },
- "AEM": {
-  "name": "Agnico Eagle Mines Limited Common Stock",
+ "CNQ": {
+  "name": "Canadian Natural Resources Limited Common Stock",
   "market": "US",
-  "sector": "Basic Materials",
+  "sector": "Energy",
   "tags": [
    "US_TOP"
   ]
  },
- "BAM": {
-  "name": "Brookfield Asset Management Inc Class A Limited Voting Shares",
+ "AEM": {
+  "name": "Agnico Eagle Mines Limited Common Stock",
   "market": "US",
-  "sector": "Real Estate",
+  "sector": "Basic Materials",
   "tags": [
    "US_TOP"
   ]
@@ -4976,6 +4961,14 @@
   "name": "National Grid Transco PLC National Grid PLC (NEW) American Depositary Shares",
   "market": "US",
   "sector": "Utilities",
+  "tags": [
+   "US_TOP"
+  ]
+ },
+ "BAM": {
+  "name": "Brookfield Asset Management Inc Class A Limited Voting Shares",
+  "market": "US",
+  "sector": "Real Estate",
   "tags": [
    "US_TOP"
   ]
