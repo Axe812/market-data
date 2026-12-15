@@ -1514,7 +1514,8 @@
   "market": "US",
   "sector": "Consumer Discretionary",
   "tags": [
-   "SP500"
+   "SP500",
+   "US_TOP"
   ]
  },
  "EXPD": {
@@ -3544,8 +3545,7 @@
   "market": "US",
   "sector": "Materials",
   "tags": [
-   "SP500",
-   "US_TOP"
+   "SP500"
   ]
  },
  "STE": {
@@ -4251,6 +4251,14 @@
    "US_TOP"
   ]
  },
+ "ASML": {
+  "name": "ASML Holding N.V. New York Registry Shares",
+  "market": "US",
+  "sector": "Technology",
+  "tags": [
+   "US_TOP"
+  ]
+ },
  "GOOGM": {
   "name": "Alphabet Inc. Depositary Shares representing a 1/20th Interest in a Share of Series A Mandatory Convertible Preferred Stock",
   "market": "US",
@@ -4261,14 +4269,6 @@
  },
  "GOOGN": {
   "name": "Alphabet Inc. Depositary Shares representing a 1/20th Interest in a Share of Series B Mandatory Convertible Preferred Stock",
-  "market": "US",
-  "sector": "Technology",
-  "tags": [
-   "US_TOP"
-  ]
- },
- "ASML": {
-  "name": "ASML Holding N.V. New York Registry Shares",
   "market": "US",
   "sector": "Technology",
   "tags": [
@@ -4299,18 +4299,18 @@
    "US_TOP"
   ]
  },
- "SNY": {
-  "name": "Sanofi ADS",
-  "market": "US",
-  "sector": "Health Care",
-  "tags": [
-   "US_TOP"
-  ]
- },
  "PDD": {
   "name": "PDD Holdings Inc. American Depositary Shares",
   "market": "US",
   "sector": "Consumer Discretionary",
+  "tags": [
+   "US_TOP"
+  ]
+ },
+ "SNY": {
+  "name": "Sanofi ADS",
+  "market": "US",
+  "sector": "Health Care",
   "tags": [
    "US_TOP"
   ]
@@ -4387,6 +4387,14 @@
    "US_TOP"
   ]
  },
+ "FER": {
+  "name": "Ferrovial N.V. Ordinary Shares",
+  "market": "US",
+  "sector": "Industrials",
+  "tags": [
+   "US_TOP"
+  ]
+ },
  "BTSGU": {
   "name": "BrightSpring Health Services Inc. Tangible Equity Unit",
   "market": "US",
@@ -4399,14 +4407,6 @@
   "name": "Zscaler Inc. Common Stock",
   "market": "US",
   "sector": "Technology",
-  "tags": [
-   "US_TOP"
-  ]
- },
- "FER": {
-  "name": "Ferrovial N.V. Ordinary Shares",
-  "market": "US",
-  "sector": "Industrials",
   "tags": [
    "US_TOP"
   ]
@@ -4427,18 +4427,18 @@
    "US_TOP"
   ]
  },
- "RVMD": {
-  "name": "Revolution Medicines Inc. Common Stock",
-  "market": "US",
-  "sector": "Health Care",
-  "tags": [
-   "US_TOP"
-  ]
- },
  "STRC": {
   "name": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
   "market": "US",
   "sector": "Technology",
+  "tags": [
+   "US_TOP"
+  ]
+ },
+ "RVMD": {
+  "name": "Revolution Medicines Inc. Common Stock",
+  "market": "US",
+  "sector": "Health Care",
   "tags": [
    "US_TOP"
   ]
@@ -4459,22 +4459,6 @@
    "US_TOP"
   ]
  },
- "HBANM": {
-  "name": "Huntington Bancshares Incorporated Depositary Shares each representing a 1/1000th interest in a share of Huntington Series I Preferred Stock",
-  "market": "US",
-  "sector": "Finance",
-  "tags": [
-   "US_TOP"
-  ]
- },
- "RKLB": {
-  "name": "Rocket Lab Corporation Common Stock",
-  "market": "US",
-  "sector": "Industrials",
-  "tags": [
-   "US_TOP"
-  ]
- },
  "ESLT": {
   "name": "Elbit Systems Ltd. Ordinary Shares",
   "market": "US",
@@ -4487,6 +4471,22 @@
   "name": "JD.com Inc. American Depositary Shares",
   "market": "US",
   "sector": "Consumer Discretionary",
+  "tags": [
+   "US_TOP"
+  ]
+ },
+ "HBANM": {
+  "name": "Huntington Bancshares Incorporated Depositary Shares each representing a 1/1000th interest in a share of Huntington Series I Preferred Stock",
+  "market": "US",
+  "sector": "Finance",
+  "tags": [
+   "US_TOP"
+  ]
+ },
+ "RKLB": {
+  "name": "Rocket Lab Corporation Common Stock",
+  "market": "US",
+  "sector": "Industrials",
   "tags": [
    "US_TOP"
   ]
@@ -4507,14 +4507,6 @@
    "US_TOP"
   ]
  },
- "ERIC": {
-  "name": "Ericsson American Depositary Shares",
-  "market": "US",
-  "sector": "Technology",
-  "tags": [
-   "US_TOP"
-  ]
- },
  "VOD": {
   "name": "Vodafone Group Plc American Depositary Shares",
   "market": "US",
@@ -4523,8 +4515,16 @@
    "US_TOP"
   ]
  },
- "TEAM": {
-  "name": "Atlassian Corporation Class A Common Stock",
+ "ERIC": {
+  "name": "Ericsson American Depositary Shares",
+  "market": "US",
+  "sector": "Technology",
+  "tags": [
+   "US_TOP"
+  ]
+ },
+ "ALAB": {
+  "name": "Astera Labs Inc. Common Stock",
   "market": "US",
   "sector": "Technology",
   "tags": [
@@ -4539,14 +4539,6 @@
    "US_TOP"
   ]
  },
- "AGNCO": {
-  "name": "AGNC Investment Corp. Depositary Shares each representing a 1/1000th interest in a share of 6.50% Series E Fixed-to-Floating Cumulative Redeemable Preferred Stock",
-  "market": "US",
-  "sector": "Real Estate",
-  "tags": [
-   "US_TOP"
-  ]
- },
  "ROIV": {
   "name": "Roivant Sciences Ltd. Common Shares",
   "market": "US",
@@ -4555,8 +4547,24 @@
    "US_TOP"
   ]
  },
- "ALAB": {
-  "name": "Astera Labs Inc. Common Stock",
+ "AGNCO": {
+  "name": "AGNC Investment Corp. Depositary Shares each representing a 1/1000th interest in a share of 6.50% Series E Fixed-to-Floating Cumulative Redeemable Preferred Stock",
+  "market": "US",
+  "sector": "Real Estate",
+  "tags": [
+   "US_TOP"
+  ]
+ },
+ "RYAAY": {
+  "name": "Ryanair Holdings plc American Depositary Shares",
+  "market": "US",
+  "sector": "Consumer Discretionary",
+  "tags": [
+   "US_TOP"
+  ]
+ },
+ "TEAM": {
+  "name": "Atlassian Corporation Class A Common Stock",
   "market": "US",
   "sector": "Technology",
   "tags": [
@@ -4595,14 +4603,6 @@
    "US_TOP"
   ]
  },
- "AGNCL": {
-  "name": "AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 7.75% Series G Fixed-Rate Reset Cumulative Redeemable Preferred Stock",
-  "market": "US",
-  "sector": "Real Estate",
-  "tags": [
-   "US_TOP"
-  ]
- },
  "TSM": {
   "name": "Taiwan Semiconductor Manufacturing Company Ltd.",
   "market": "US",
@@ -4627,10 +4627,10 @@
    "US_TOP"
   ]
  },
- "SHEL": {
-  "name": "Shell PLC American Depositary Shares (each representing two (2) Ordinary Shares) ",
+ "TM": {
+  "name": "Toyota Motor Corporation Common Stock",
   "market": "US",
-  "sector": "Energy",
+  "sector": "Industrials",
   "tags": [
    "US_TOP"
   ]
@@ -4643,10 +4643,10 @@
    "US_TOP"
   ]
  },
- "TM": {
-  "name": "Toyota Motor Corporation Common Stock",
+ "SHEL": {
+  "name": "Shell PLC American Depositary Shares (each representing two (2) Ordinary Shares) ",
   "market": "US",
-  "sector": "Industrials",
+  "sector": "Energy",
   "tags": [
    "US_TOP"
   ]
@@ -4699,14 +4699,6 @@
    "US_TOP"
   ]
  },
- "TTE": {
-  "name": "TotalEnergies SE Ordinary Shares",
-  "market": "US",
-  "sector": "Energy",
-  "tags": [
-   "US_TOP"
-  ]
- },
  "KOF": {
   "name": "Coca Cola Femsa S.A.B. de C.V.  American Depositary Shares each representing 10 Units (each Unit consists of 3 Series B Shares and 5 Series L Shares)",
   "market": "US",
@@ -4715,18 +4707,26 @@
    "US_TOP"
   ]
  },
- "TD": {
-  "name": "Toronto Dominion Bank (The) Common Stock",
-  "market": "US",
-  "sector": "Finance",
-  "tags": [
-   "US_TOP"
-  ]
- },
  "NVO": {
   "name": "Novo Nordisk A/S Common Stock",
   "market": "US",
   "sector": "Health Care",
+  "tags": [
+   "US_TOP"
+  ]
+ },
+ "TTE": {
+  "name": "TotalEnergies SE Ordinary Shares",
+  "market": "US",
+  "sector": "Energy",
+  "tags": [
+   "US_TOP"
+  ]
+ },
+ "TD": {
+  "name": "Toronto Dominion Bank (The) Common Stock",
+  "market": "US",
+  "sector": "Finance",
   "tags": [
    "US_TOP"
   ]
@@ -4763,6 +4763,14 @@
    "US_TOP"
   ]
  },
+ "UL": {
+  "name": "Unilever PLC American Depositary Shares (each representing One Ordinary Share)",
+  "market": "US",
+  "sector": "Consumer Discretionary",
+  "tags": [
+   "US_TOP"
+  ]
+ },
  "SMFG": {
   "name": "Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan)",
   "market": "US",
@@ -4771,10 +4779,10 @@
    "US_TOP"
   ]
  },
- "UL": {
-  "name": "Unilever PLC American Depositary Shares (each representing One Ordinary Share)",
+ "IBN": {
+  "name": "ICICI Bank Limited Common Stock",
   "market": "US",
-  "sector": "Consumer Discretionary",
+  "sector": "Finance",
   "tags": [
    "US_TOP"
   ]
@@ -4789,14 +4797,6 @@
  },
  "UBS": {
   "name": "UBS Group AG Registered Ordinary Shares",
-  "market": "US",
-  "sector": "Finance",
-  "tags": [
-   "US_TOP"
-  ]
- },
- "IBN": {
-  "name": "ICICI Bank Limited Common Stock",
   "market": "US",
   "sector": "Finance",
   "tags": [
@@ -4835,6 +4835,14 @@
    "US_TOP"
   ]
  },
+ "MFG": {
+  "name": "Mizuho Financial Group Inc. Sponosred ADR (Japan)",
+  "market": "US",
+  "sector": "Finance",
+  "tags": [
+   "US_TOP"
+  ]
+ },
  "NET": {
   "name": "Cloudflare Inc. Class A Common Stock",
   "market": "US",
@@ -4847,14 +4855,6 @@
   "name": "BP p.l.c. Common Stock",
   "market": "US",
   "sector": "Energy",
-  "tags": [
-   "US_TOP"
-  ]
- },
- "MFG": {
-  "name": "Mizuho Financial Group Inc. Sponosred ADR (Japan)",
-  "market": "US",
-  "sector": "Finance",
   "tags": [
    "US_TOP"
   ]
@@ -4875,14 +4875,6 @@
    "US_TOP"
   ]
  },
- "PBR": {
-  "name": "Petroleo Brasileiro S.A. Petrobras ADS",
-  "market": "US",
-  "sector": "Energy",
-  "tags": [
-   "US_TOP"
-  ]
- },
  "GSK": {
   "name": "GSK plc American Depositary Shares (Each representing two Ordinary Shares)",
   "market": "US",
@@ -4891,16 +4883,8 @@
    "US_TOP"
   ]
  },
- "SNOW": {
-  "name": "Snowflake Inc. Common Stock",
-  "market": "US",
-  "sector": "Technology",
-  "tags": [
-   "US_TOP"
-  ]
- },
- "EQNR": {
-  "name": "Equinor ASA",
+ "PBR": {
+  "name": "Petroleo Brasileiro S.A. Petrobras ADS",
   "market": "US",
   "sector": "Energy",
   "tags": [
@@ -4923,10 +4907,18 @@
    "US_TOP"
   ]
  },
- "CNQ": {
-  "name": "Canadian Natural Resources Limited Common Stock",
+ "RACE": {
+  "name": "Ferrari N.V. Common Shares",
   "market": "US",
-  "sector": "Energy",
+  "sector": "Industrials",
+  "tags": [
+   "US_TOP"
+  ]
+ },
+ "SNOW": {
+  "name": "Snowflake Inc. Common Stock",
+  "market": "US",
+  "sector": "Technology",
   "tags": [
    "US_TOP"
   ]
@@ -4939,10 +4931,18 @@
    "US_TOP"
   ]
  },
- "RACE": {
-  "name": "Ferrari N.V. Common Shares",
+ "EQNR": {
+  "name": "Equinor ASA",
   "market": "US",
-  "sector": "Industrials",
+  "sector": "Energy",
+  "tags": [
+   "US_TOP"
+  ]
+ },
+ "CNQ": {
+  "name": "Canadian Natural Resources Limited Common Stock",
+  "market": "US",
+  "sector": "Energy",
   "tags": [
    "US_TOP"
   ]
@@ -4963,10 +4963,10 @@
    "US_TOP"
   ]
  },
- "E": {
-  "name": "ENI S.p.A. Common Stock",
+ "BAM": {
+  "name": "Brookfield Asset Management Inc Class A Limited Voting Shares",
   "market": "US",
-  "sector": "Energy",
+  "sector": "Real Estate",
   "tags": [
    "US_TOP"
   ]
@@ -4979,32 +4979,24 @@
    "US_TOP"
   ]
  },
- "BAM": {
-  "name": "Brookfield Asset Management Inc Class A Limited Voting Shares",
+ "E": {
+  "name": "ENI S.p.A. Common Stock",
   "market": "US",
-  "sector": "Real Estate",
+  "sector": "Energy",
   "tags": [
    "US_TOP"
   ]
  },
- "EPD": {
-  "name": "Enterprise Products Partners L.P. Common Stock",
+ "CP": {
+  "name": "Canadian Pacific Kansas City Limited Common Shares",
   "market": "US",
-  "sector": "Utilities",
+  "sector": "Industrials",
   "tags": [
    "US_TOP"
   ]
  },
  "000001.SZ": {
   "name": "平安银行",
-  "market": "CN",
-  "sector": "",
-  "tags": [
-   "CSI300"
-  ]
- },
- "000002.SZ": {
-  "name": "万科A",
   "market": "CN",
   "sector": "",
   "tags": [
@@ -5093,14 +5085,6 @@
  },
  "000568.SZ": {
   "name": "泸州老窖",
-  "market": "CN",
-  "sector": "",
-  "tags": [
-   "CSI300"
-  ]
- },
- "000596.SZ": {
-  "name": "古井贡酒",
   "market": "CN",
   "sector": "",
   "tags": [
@@ -5219,6 +5203,14 @@
    "CSI300"
   ]
  },
+ "000958.SZ": {
+  "name": "电投产融",
+  "market": "CN",
+  "sector": "",
+  "tags": [
+   "CSI300"
+  ]
+ },
  "000963.SZ": {
   "name": "华东医药",
   "market": "CN",
@@ -5251,8 +5243,8 @@
    "CSI300"
   ]
  },
- "000999.SZ": {
-  "name": "华润三九",
+ "001248.SZ": {
+  "name": "华润新能源",
   "market": "CN",
   "sector": "",
   "tags": [
@@ -5267,8 +5259,16 @@
    "CSI300"
   ]
  },
- "001391.SZ": {
-  "name": "国货航",
+ "001309.SZ": {
+  "name": "德明利",
+  "market": "CN",
+  "sector": "",
+  "tags": [
+   "CSI300"
+  ]
+ },
+ "001399.SZ": {
+  "name": "惠科股份",
   "market": "CN",
   "sector": "",
   "tags": [
@@ -5293,6 +5293,14 @@
  },
  "002001.SZ": {
   "name": "新和成",
+  "market": "CN",
+  "sector": "",
+  "tags": [
+   "CSI300"
+  ]
+ },
+ "002008.SZ": {
+  "name": "大族激光",
   "market": "CN",
   "sector": "",
   "tags": [
@@ -5339,8 +5347,32 @@
    "CSI300"
   ]
  },
+ "002080.SZ": {
+  "name": "中材科技",
+  "market": "CN",
+  "sector": "",
+  "tags": [
+   "CSI300"
+  ]
+ },
+ "002128.SZ": {
+  "name": "电投能源",
+  "market": "CN",
+  "sector": "",
+  "tags": [
+   "CSI300"
+  ]
+ },
  "002142.SZ": {
   "name": "宁波银行",
+  "market": "CN",
+  "sector": "",
+  "tags": [
+   "CSI300"
+  ]
+ },
+ "002156.SZ": {
+  "name": "通富微电",
   "market": "CN",
   "sector": "",
   "tags": [
@@ -5381,6 +5413,14 @@
  },
  "002241.SZ": {
   "name": "歌尔股份",
+  "market": "CN",
+  "sector": "",
+  "tags": [
+   "CSI300"
+  ]
+ },
+ "002281.SZ": {
+  "name": "光迅科技",
   "market": "CN",
   "sector": "",
   "tags": [
@@ -5429,6 +5469,14 @@
  },
  "002371.SZ": {
   "name": "北方华创",
+  "market": "CN",
+  "sector": "",
+  "tags": [
+   "CSI300"
+  ]
+ },
+ "002379.SZ": {
+  "name": "宏桥控股",
   "market": "CN",
   "sector": "",
   "tags": [
@@ -5651,24 +5699,8 @@
    "CSI300"
   ]
  },
- "300122.SZ": {
-  "name": "智飞生物",
-  "market": "CN",
-  "sector": "",
-  "tags": [
-   "CSI300"
-  ]
- },
  "300124.SZ": {
   "name": "汇川技术",
-  "market": "CN",
-  "sector": "",
-  "tags": [
-   "CSI300"
-  ]
- },
- "300251.SZ": {
-  "name": "光线传媒",
   "market": "CN",
   "sector": "",
   "tags": [
@@ -5709,14 +5741,6 @@
  },
  "300408.SZ": {
   "name": "三环集团",
-  "market": "CN",
-  "sector": "",
-  "tags": [
-   "CSI300"
-  ]
- },
- "300413.SZ": {
-  "name": "芒果超媒",
   "market": "CN",
   "sector": "",
   "tags": [
@@ -5779,8 +5803,8 @@
    "CSI300"
   ]
  },
- "300628.SZ": {
-  "name": "亿联网络",
+ "300604.SZ": {
+  "name": "长川科技",
   "market": "CN",
   "sector": "",
   "tags": [
@@ -5819,8 +5843,8 @@
    "CSI300"
   ]
  },
- "300832.SZ": {
-  "name": "新产业",
+ "300857.SZ": {
+  "name": "协创数据",
   "market": "CN",
   "sector": "",
   "tags": [
@@ -5829,14 +5853,6 @@
  },
  "300866.SZ": {
   "name": "安克创新",
-  "market": "CN",
-  "sector": "",
-  "tags": [
-   "CSI300"
-  ]
- },
- "300896.SZ": {
-  "name": "爱美客",
   "market": "CN",
   "sector": "",
   "tags": [
@@ -5859,8 +5875,8 @@
    "CSI300"
   ]
  },
- "301236.SZ": {
-  "name": "软通动力",
+ "301200.SZ": {
+  "name": "大族数控",
   "market": "CN",
   "sector": "",
   "tags": [
@@ -5877,6 +5893,22 @@
  },
  "301308.SZ": {
   "name": "江波龙",
+  "market": "CN",
+  "sector": "",
+  "tags": [
+   "CSI300"
+  ]
+ },
+ "301377.SZ": {
+  "name": "鼎泰高科",
+  "market": "CN",
+  "sector": "",
+  "tags": [
+   "CSI300"
+  ]
+ },
+ "301526.SZ": {
+  "name": "国际复材",
   "market": "CN",
   "sector": "",
   "tags": [
@@ -6051,24 +6083,8 @@
    "CSI300"
   ]
  },
- "600061.SS": {
-  "name": "国投资本",
-  "market": "CN",
-  "sector": "",
-  "tags": [
-   "CSI300"
-  ]
- },
  "600066.SS": {
   "name": "宇通客车",
-  "market": "CN",
-  "sector": "",
-  "tags": [
-   "CSI300"
-  ]
- },
- "600085.SS": {
-  "name": "同仁堂",
   "market": "CN",
   "sector": "",
   "tags": [
@@ -6187,6 +6203,14 @@
    "CSI300"
   ]
  },
+ "600236.SS": {
+  "name": "桂冠电力",
+  "market": "CN",
+  "sector": "",
+  "tags": [
+   "CSI300"
+  ]
+ },
  "600276.SS": {
   "name": "恒瑞医药",
   "market": "CN",
@@ -6291,14 +6315,6 @@
    "CSI300"
   ]
  },
- "600515.SS": {
-  "name": "海南机场",
-  "market": "CN",
-  "sector": "",
-  "tags": [
-   "CSI300"
-  ]
- },
  "600519.SS": {
   "name": "贵州茅台",
   "market": "CN",
@@ -6331,14 +6347,6 @@
    "CSI300"
   ]
  },
- "600570.SS": {
-  "name": "恒生电子",
-  "market": "CN",
-  "sector": "",
-  "tags": [
-   "CSI300"
-  ]
- },
  "600584.SS": {
   "name": "长电科技",
   "market": "CN",
@@ -6349,22 +6357,6 @@
  },
  "600585.SS": {
   "name": "海螺水泥",
-  "market": "CN",
-  "sector": "",
-  "tags": [
-   "CSI300"
-  ]
- },
- "600588.SS": {
-  "name": "用友网络",
-  "market": "CN",
-  "sector": "",
-  "tags": [
-   "CSI300"
-  ]
- },
- "600600.SS": {
-  "name": "青岛啤酒",
   "market": "CN",
   "sector": "",
   "tags": [
@@ -6435,14 +6427,6 @@
    "CSI300"
   ]
  },
- "600845.SS": {
-  "name": "宝信软件",
-  "market": "CN",
-  "sector": "",
-  "tags": [
-   "CSI300"
-  ]
- },
  "600875.SS": {
   "name": "东方电气",
   "market": "CN",
@@ -6485,14 +6469,6 @@
  },
  "600905.SS": {
   "name": "三峡能源",
-  "market": "CN",
-  "sector": "",
-  "tags": [
-   "CSI300"
-  ]
- },
- "600918.SS": {
-  "name": "中泰证券",
   "market": "CN",
   "sector": "",
   "tags": [
@@ -6595,22 +6571,6 @@
    "CSI300"
   ]
  },
- "601021.SS": {
-  "name": "春秋航空",
-  "market": "CN",
-  "sector": "",
-  "tags": [
-   "CSI300"
-  ]
- },
- "601058.SS": {
-  "name": "赛轮轮胎",
-  "market": "CN",
-  "sector": "",
-  "tags": [
-   "CSI300"
-  ]
- },
  "601066.SS": {
   "name": "中信建投",
   "market": "CN",
@@ -6651,24 +6611,8 @@
    "CSI300"
   ]
  },
- "601117.SS": {
-  "name": "中国化学",
-  "market": "CN",
-  "sector": "",
-  "tags": [
-   "CSI300"
-  ]
- },
  "601127.SS": {
   "name": "赛力斯",
-  "market": "CN",
-  "sector": "",
-  "tags": [
-   "CSI300"
-  ]
- },
- "601136.SS": {
-  "name": "首创证券",
   "market": "CN",
   "sector": "",
   "tags": [
@@ -6685,6 +6629,14 @@
  },
  "601166.SS": {
   "name": "兴业银行",
+  "market": "CN",
+  "sector": "",
+  "tags": [
+   "CSI300"
+  ]
+ },
+ "601168.SS": {
+  "name": "西部矿业",
   "market": "CN",
   "sector": "",
   "tags": [
@@ -6829,14 +6781,6 @@
  },
  "601601.SS": {
   "name": "中国太保",
-  "market": "CN",
-  "sector": "",
-  "tags": [
-   "CSI300"
-  ]
- },
- "601607.SS": {
-  "name": "上海医药",
   "market": "CN",
   "sector": "",
   "tags": [
@@ -7003,6 +6947,14 @@
    "CSI300"
   ]
  },
+ "601869.SS": {
+  "name": "长飞光纤",
+  "market": "CN",
+  "sector": "",
+  "tags": [
+   "CSI300"
+  ]
+ },
  "601872.SS": {
   "name": "招商轮船",
   "market": "CN",
@@ -7013,14 +6965,6 @@
  },
  "601877.SS": {
   "name": "正泰电器",
-  "market": "CN",
-  "sector": "",
-  "tags": [
-   "CSI300"
-  ]
- },
- "601878.SS": {
-  "name": "浙商证券",
   "market": "CN",
   "sector": "",
   "tags": [
@@ -7131,6 +7075,22 @@
    "CSI300"
   ]
  },
+ "603228.SS": {
+  "name": "景旺电子",
+  "market": "CN",
+  "sector": "",
+  "tags": [
+   "CSI300"
+  ]
+ },
+ "603256.SS": {
+  "name": "宏和科技",
+  "market": "CN",
+  "sector": "",
+  "tags": [
+   "CSI300"
+  ]
+ },
  "603259.SS": {
   "name": "药明康德",
   "market": "CN",
@@ -7147,6 +7107,14 @@
    "CSI300"
   ]
  },
+ "603268.SS": {
+  "name": "恒力重工",
+  "market": "CN",
+  "sector": "",
+  "tags": [
+   "CSI300"
+  ]
+ },
  "603288.SS": {
   "name": "海天味业",
   "market": "CN",
@@ -7157,22 +7125,6 @@
  },
  "603296.SS": {
   "name": "华勤技术",
-  "market": "CN",
-  "sector": "",
-  "tags": [
-   "CSI300"
-  ]
- },
- "603369.SS": {
-  "name": "今世缘",
-  "market": "CN",
-  "sector": "",
-  "tags": [
-   "CSI300"
-  ]
- },
- "603392.SS": {
-  "name": "万泰生物",
   "market": "CN",
   "sector": "",
   "tags": [
@@ -7243,14 +7195,6 @@
    "CSI300"
   ]
  },
- "688009.SS": {
-  "name": "中国通号",
-  "market": "CN",
-  "sector": "",
-  "tags": [
-   "CSI300"
-  ]
- },
  "688012.SS": {
   "name": "中微公司",
   "market": "CN",
@@ -7307,6 +7251,14 @@
    "CSI300"
   ]
  },
+ "688120.SS": {
+  "name": "华海清科",
+  "market": "CN",
+  "sector": "",
+  "tags": [
+   "CSI300"
+  ]
+ },
  "688126.SS": {
   "name": "沪硅产业",
   "market": "CN",
@@ -7331,6 +7283,14 @@
    "CSI300"
   ]
  },
+ "688249.SS": {
+  "name": "晶合集成",
+  "market": "CN",
+  "sector": "",
+  "tags": [
+   "CSI300"
+  ]
+ },
  "688256.SS": {
   "name": "寒武纪",
   "market": "CN",
@@ -7347,8 +7307,16 @@
    "CSI300"
   ]
  },
- "688303.SS": {
-  "name": "大全能源",
+ "688347.SS": {
+  "name": "华虹宏力",
+  "market": "CN",
+  "sector": "",
+  "tags": [
+   "CSI300"
+  ]
+ },
+ "688361.SS": {
+  "name": "中科飞测",
   "market": "CN",
   "sector": "",
   "tags": [
@@ -7363,8 +7331,8 @@
    "CSI300"
   ]
  },
- "688472.SS": {
-  "name": "阿特斯",
+ "688498.SS": {
+  "name": "源杰科技",
   "market": "CN",
   "sector": "",
   "tags": [
@@ -7381,6 +7349,38 @@
  },
  "688521.SS": {
   "name": "芯原股份",
+  "market": "CN",
+  "sector": "",
+  "tags": [
+   "CSI300"
+  ]
+ },
+ "688525.SS": {
+  "name": "佰维存储",
+  "market": "CN",
+  "sector": "",
+  "tags": [
+   "CSI300"
+  ]
+ },
+ "688702.SS": {
+  "name": "盛科通信",
+  "market": "CN",
+  "sector": "",
+  "tags": [
+   "CSI300"
+  ]
+ },
+ "688729.SS": {
+  "name": "屹唐股份",
+  "market": "CN",
+  "sector": "",
+  "tags": [
+   "CSI300"
+  ]
+ },
+ "688783.SS": {
+  "name": "西安奕材",
   "market": "CN",
   "sector": "",
   "tags": [
