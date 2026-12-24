@@ -110,14 +110,6 @@
    "SP500"
   ]
  },
- "ARE": {
-  "name": "Alexandria Real Estate Equities",
-  "market": "US",
-  "sector": "Real Estate",
-  "tags": [
-   "SP500"
-  ]
- },
  "ALGN": {
   "name": "Align Technology",
   "market": "US",
@@ -812,6 +804,14 @@
   "name": "Charter Communications",
   "market": "US",
   "sector": "Communication Services",
+  "tags": [
+   "SP500"
+  ]
+ },
+ "LNG": {
+  "name": "Cheniere Energy",
+  "market": "US",
+  "sector": "Energy",
   "tags": [
    "SP500"
   ]
@@ -2688,14 +2688,6 @@
    "US_TOP"
   ]
  },
- "MOS": {
-  "name": "Mosaic Company (The)",
-  "market": "US",
-  "sector": "Materials",
-  "tags": [
-   "SP500"
-  ]
- },
  "MSI": {
   "name": "Motorola Solutions",
   "market": "US",
@@ -3308,6 +3300,15 @@
   "sector": "Industrials",
   "tags": [
    "SP500"
+  ]
+ },
+ "ROIV": {
+  "name": "Roivant Sciences",
+  "market": "US",
+  "sector": "Health Care",
+  "tags": [
+   "SP500",
+   "US_TOP"
   ]
  },
  "ROL": {
@@ -4549,14 +4550,6 @@
   "name": "AGNC Investment Corp. Depositary Shares each representing a 1/1000th interest in a share of 6.50% Series E Fixed-to-Floating Cumulative Redeemable Preferred Stock",
   "market": "US",
   "sector": "Real Estate",
-  "tags": [
-   "US_TOP"
-  ]
- },
- "ROIV": {
-  "name": "Roivant Sciences Ltd. Common Shares",
-  "market": "US",
-  "sector": "Health Care",
   "tags": [
    "US_TOP"
   ]
